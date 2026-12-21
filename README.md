@@ -318,13 +318,15 @@ dotnet logiplugintool verify dist/MacroClaudePlugin.lplug4
 **Recommended** — via the
 [Claude Code Companions](https://github.com/lexfrei/ccc) marketplace:
 
-```bash
+```text
 # one-time: add the marketplace
 /plugin marketplace add lexfrei/ccc
 
 # install the hook plugin
-/plugin install macro-claude@claude-code-companions
+/plugin install mx-console-status@claude-code-companions
 ```
+
+The plugin used to be named `macro-claude`. An existing installation migrates to the new name once its copy of the marketplace is updated with `/plugin marketplace update claude-code-companions`. If the hooks stop writing status files after that, install it once under the new name with `/plugin install mx-console-status@claude-code-companions`.
 
 **Alternative** — manual install (if you don't use CCC):
 

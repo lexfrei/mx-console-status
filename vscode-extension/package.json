@@ -8,12 +8,12 @@
   "license": "BSD-3-Clause",
   "repository": {
     "type": "git",
-    "url": "https://github.com/lexfrei/macro-claude.git",
+    "url": "https://github.com/lexfrei/mx-console-status.git",
     "directory": "vscode-extension"
   },
-  "homepage": "https://github.com/lexfrei/macro-claude#readme",
+  "homepage": "https://github.com/lexfrei/mx-console-status#readme",
   "bugs": {
-    "url": "https://github.com/lexfrei/macro-claude/issues"
+    "url": "https://github.com/lexfrei/mx-console-status/issues"
   },
   "engines": {
     "vscode": "^1.95.0",

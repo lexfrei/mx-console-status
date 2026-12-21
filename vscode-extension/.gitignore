@@ -1,4 +1,4 @@
 # Copied from repo root by the `prepackage` npm script before vsce
-# runs, so the VSIX embeds the MIT license text without duplicating
+# runs, so the VSIX embeds the BSD 3-Clause license text without duplicating
 # the source file in git.
 LICENSE

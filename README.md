@@ -1,7 +1,7 @@
 # macro-claude
 
-[![CI](https://github.com/lexfrei/macro-claude/actions/workflows/ci.yml/badge.svg)](https://github.com/lexfrei/macro-claude/actions/workflows/ci.yml)
-[![Release](https://github.com/lexfrei/macro-claude/actions/workflows/release.yml/badge.svg)](https://github.com/lexfrei/macro-claude/actions/workflows/release.yml)
+[![CI](https://github.com/lexfrei/mx-console-status/actions/workflows/ci.yml/badge.svg)](https://github.com/lexfrei/mx-console-status/actions/workflows/ci.yml)
+[![Release](https://github.com/lexfrei/mx-console-status/actions/workflows/release.yml/badge.svg)](https://github.com/lexfrei/mx-console-status/actions/workflows/release.yml)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](LICENSE)
 
 Live status of every running Claude Code session on a Logitech MX Creative
@@ -140,7 +140,7 @@ combination. Thresholds are:
 ## Components
 
 ```text
-macro-claude/
+mx-console-status/
 ├── hooks/                        bash   session monitor + idempotent installer
 ├── plugin/
 │   ├── MacroClaudePlugin/        C# 8   Logi Actions SDK plugin (the macropad side)
@@ -318,13 +318,15 @@ dotnet logiplugintool verify dist/MacroClaudePlugin.lplug4
 **Recommended** — via the
 [Claude Code Companions](https://github.com/lexfrei/ccc) marketplace:
 
-```bash
+```text
 # one-time: add the marketplace
 /plugin marketplace add lexfrei/ccc
 
 # install the hook plugin
-/plugin install macro-claude@claude-code-companions
+/plugin install mx-console-status@claude-code-companions
 ```
+
+The plugin used to be named `macro-claude`. An existing installation migrates to the new name once its copy of the marketplace is updated with `/plugin marketplace update claude-code-companions`. If the hooks stop writing status files after that, install it once under the new name with `/plugin install mx-console-status@claude-code-companions`.
 
 **Alternative** — manual install (if you don't use CCC):
 

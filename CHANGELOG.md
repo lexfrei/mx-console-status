@@ -6,7 +6,11 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+- The repository is now `lexfrei/mx-console-status`, and the hook plugin in the Claude Code Companions marketplace is `mx-console-status`. Install it with `/plugin install mx-console-status@claude-code-companions`; an existing `macro-claude` installation migrates once the marketplace is updated with `/plugin marketplace update claude-code-companions`.
+
 ### Fixed
+- The Loupedeck package listing and the Homebrew formula declared MIT after the project moved to BSD 3-Clause. Both now say BSD-3-Clause.
 - Broken-placeholder icons on the macropad when `~/.claude/projects`
   had grown large. `StatusReader` used to locate each session's
   transcript by recursively enumerating every file under that

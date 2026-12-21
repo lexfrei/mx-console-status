@@ -1,6 +1,6 @@
 # macro-claude VS Code Bridge
 
-Companion extension for [macro-claude](https://github.com/lexfrei/macro-claude) —
+Companion extension for [macro-claude](https://github.com/lexfrei/mx-console-status) —
 a Logi MX Creative Console plugin that shows live Claude Code session
 status on macropad keys.
 

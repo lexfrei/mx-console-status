@@ -28,7 +28,7 @@ version: 1.0
 author: Aleksei Sviridkin
 
 # Copyright information.
-copyright: Copyright © 2026 Aleksei Sviridkin. MIT licensed.
+copyright: Copyright © 2026 Aleksei Sviridkin. BSD-3-Clause licensed.
 
 
 # ==================================================================================================
@@ -64,10 +64,10 @@ minimumLoupedeckVersion: 6.0
 
 # Name of the license that the plugin is licensed under. Select the one that
 # you prefer. NOTE: GPL is not compatible with Loupedeck Marketplace.
-license: MIT
+license: BSD-3-Clause
 
 # URL of the plugin license.
-licenseUrl: https://opensource.org/licenses/MIT
+licenseUrl: https://opensource.org/licenses/BSD-3-Clause
 
 # URL of the support page where users can send improvement suggestions and
 # report bugs. Shown in Loupedeck Marketplace.

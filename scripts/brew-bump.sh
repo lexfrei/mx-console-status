@@ -95,7 +95,7 @@ class MacroClaude < Formula
   version "${VERSION}"
   url "https://github.com/lexfrei/mx-console-status/releases/download/${TAG}/${ARTIFACT}"
   sha256 "${SHA256}"
-  license "MIT"
+  license "BSD-3-Clause"
   depends_on :macos
 
   def install
